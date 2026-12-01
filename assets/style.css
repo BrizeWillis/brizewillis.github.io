@@ -60,6 +60,12 @@ h2 { font-size: 30px; margin: 0 0 18px; }
 .shot { margin: 0; }
 .shot figcaption { text-wrap: balance; }
 .shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); text-align: center; }
+/* Les codes cadeaux d'un jeu : l'ancre #codes, où mène le lien de l'appli */
+.codes { padding: 20px 24px; margin: 28px 0 24px; scroll-margin-top: 16px; }
+.codes:target { border-color: var(--red); }
+.codes h2 { font-size: 24px; margin: 0 0 10px; }
+.codes p { margin: 0 0 8px; }
+.codes p:last-child { margin-bottom: 0; }
 
 /* Les pages de textes : confidentialité, mentions légales */
 .doc { padding: 32px; margin-bottom: 40px; }
@@ -87,6 +93,7 @@ footer p { margin: 0; }
   .split { grid-template-columns: 1fr; gap: 24px; }
   .split h1 { font-size: 36px; }
   .shot { max-width: 280px; margin: 0 auto; }
+  .codes { padding: 18px; }
   .doc { padding: 22px 18px; }
   .doc h1 { font-size: 30px; }
   .top { padding: 12px 16px; }
