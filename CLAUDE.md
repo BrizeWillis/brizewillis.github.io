@@ -1,0 +1,51 @@
+# Le site pixelabsgames.com
+
+Le site du studio PixeLabs Games, publié par GitHub Pages depuis `main` (domaine dans `CNAME`). Avec `.nojekyll`,
+chaque fichier du dépôt est servi tel quel, celui-ci compris. Le dépôt est public : rien de privé ici (mot de passe,
+clé, code cadeau en clair, coordonnées en plus de celles des mentions légales).
+
+## Qui fait quoi (choix de Cédric, 6 décembre 2026)
+
+- **Chaque jeu tient sa page, sa carte de l'accueil, ses images, ses codes cadeaux et sa partie de la
+  confidentialité.** Double Six, son projet Claude : `double-six/`, sa carte dans `index.html`, `assets/double-six-*`
+  et la partie `id="double-six"` de `confidentialite/index.html`. Patchwork Party, son projet : `patchwork-party/`
+  et sa carte.
+- **Le fil administratif du studio** (projet Patchwork Party) tient tout le reste : l'accueil hors cartes des jeux, la
+  confidentialité hors parties des jeux, les mentions légales, `app-ads.txt`, `404.html`, `assets/style.css`, le haut
+  et le bas des pages.
+- Un changement commun (style, haut ou bas des pages) se fait sans changer l'aspect des autres pages, et se dit dans
+  la pull request.
+
+## Comment travailler
+
+- Partir du dernier `main` : plusieurs projets écrivent ici.
+- Une branche par travail, une pull request en français (« Double Six : … »), que Claude fusionne lui-même sans
+  attendre (accord de Cédric du 11 novembre 2026), puis il dit à Cédric en une ligne ce qui a changé, avec le lien.
+- Ne fusionner que ses propres pull requests, jamais celle de quelqu'un d'autre : le dépôt est public.
+- Pas de robot ni de modèle de pull request. Après la fusion, vérifier en ligne avec `curl` (code 200, le bon `?v=`
+  de l'image) : la mise en ligne prend une ou deux minutes.
+
+## Ce qui ne bouge pas
+
+- La balise `google-site-verification` en tête de chaque page : la Play Console vérifie le site par elle.
+- Les adresses où mènent les applis et les consoles : https://pixelabsgames.com/confidentialite/ (une partie par jeu,
+  son ancre est le nom du jeu), l'ancre `des-de-plateau` dans le titre Double Six de la confidentialité (le message
+  RGPD d'AdMob de Double Six y mène), et https://pixelabsgames.com/double-six/#codes (le lien de l'appli y arrive).
+- `app-ads.txt` (AdMob le lit), `CNAME`, `.nojekyll`.
+
+## Écrire
+
+- Français, en « vous ». Espace insécable (U+00A0) avant « : », « ; », « ! », « ? » et à l'intérieur des « » ;
+  apostrophe ’ (U+2019), jamais '. Pour remplacer un texte, le chercher avec ces caractères.
+- Le site suit la fiche Google Play de chaque jeu (icône, version, description, nouveautés) : à chaque nouvelle
+  version, mettre sa page et sa carte de l'accueil à jour de soi-même, sans attendre qu'on le demande.
+- Une image changée garde son nom de fichier et prend `?v=<version du jeu>` partout où elle sert (accueil et page).
+  L'icône d'un jeu : l'adresse `og:image` de sa fiche publique, en `=s512`, réduite à 440 × 440 en JPEG.
+
+## Codes cadeaux
+
+- Une partie « Codes cadeaux en cours » (`id="codes"`), juste avant le bouton « Télécharger sur Google Play ». Le
+  lendemain du dernier jour d'un code, sa ligne devient « Aucun code en ce moment. » ; le titre et la ligne « Pour
+  l'utiliser… » restent.
+- Rien sur Discord ni sur les réseaux sans le « validé » de Cédric sur le texte exact.
+- Les codes de Patchwork Party sont dans `patchwork-party/codes.json`, en empreintes seulement (voir `README.md`).
