@@ -8,8 +8,8 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 
 - **Chaque jeu tient sa page, sa carte de l'accueil, ses images, ses codes cadeaux et sa partie de la
   confidentialité.** Double Six, son projet Claude : `double-six/`, sa carte dans `index.html`, `assets/double-six-*`
-  et la partie `id="double-six"` de `confidentialite/index.html`. Patchwork Party, son projet : `patchwork-party/`
-  et sa carte.
+  et la partie `id="double-six"` de la confidentialité, dans ses deux langues (`confidentialite/index.html` et
+  `en/privacy/index.html`). Patchwork Party, son projet : `patchwork-party/` et sa carte.
 - **Le fil administratif du studio** (projet Patchwork Party) tient tout le reste : l'accueil hors cartes des jeux, la
   confidentialité hors parties des jeux, les mentions légales, `app-ads.txt`, `404.html`, `assets/style.css`, le haut
   et le bas des pages.
@@ -32,6 +32,17 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   son ancre est le nom du jeu), l'ancre `des-de-plateau` dans le titre Double Six de la confidentialité (le message
   RGPD d'AdMob de Double Six y mène), et https://pixelabsgames.com/double-six/#codes (le lien de l'appli y arrive).
 - `app-ads.txt` (AdMob le lit), `CNAME`, `.nojekyll`.
+
+## La confidentialité, en deux langues
+
+- `confidentialite/` (en français, où mènent les applis) et `en/privacy/` (en anglais, demandée par Cédric le
+  6 décembre 2026) ont les mêmes parties et les mêmes ancres. Chacune a en haut un lien vers l'autre, et la page
+  française en a un aussi sous le titre de chaque jeu, là où arrivent les applis. Un nouveau jeu a sa partie dans les
+  deux, avec ce lien.
+- Tout changement de l'une se fait aussi dans l'autre, dans la même pull request ; leurs dates « Dernière mise à
+  jour » et « Last updated » restent les mêmes.
+- En anglais : apostrophe ’, guillemets “ ”, pas d'espace avant « : ». Un nom vu dans un jeu s'écrit comme le jeu
+  l'affiche, avec sa traduction entre parenthèses s'il n'est pas en anglais (Patchwork Party n'existe qu'en français).
 
 ## Écrire
 
