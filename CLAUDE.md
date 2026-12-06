@@ -7,9 +7,10 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 ## Qui fait quoi (choix de Cédric, 6 décembre 2026)
 
 - **Chaque jeu tient sa page, sa carte de l'accueil, ses images, ses codes cadeaux et sa partie de la
-  confidentialité.** Double Six, son projet Claude : `double-six/`, sa carte dans `index.html`, `assets/double-six-*`
-  et la partie `id="double-six"` de la confidentialité, dans ses deux langues (`confidentialite/index.html` et
-  `en/privacy/index.html`). Patchwork Party, son projet : `patchwork-party/` et sa carte.
+  confidentialité.** Double Six, son projet Claude : sa page, dans ses deux langues (`double-six/` et
+  `en/double-six/`), sa carte dans `index.html`, `assets/double-six-*` et la partie `id="double-six"` de la
+  confidentialité, dans ses deux langues aussi (`confidentialite/index.html` et `en/privacy/index.html`). Patchwork
+  Party, son projet : `patchwork-party/` et sa carte.
 - **Le fil administratif du studio** (projet Patchwork Party) tient tout le reste : l'accueil hors cartes des jeux, la
   confidentialité hors parties des jeux, les mentions légales, `app-ads.txt`, `404.html`, `assets/style.css`, le haut
   et le bas des pages.
@@ -31,32 +32,43 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 - Les adresses où mènent les applis et les consoles : https://pixelabsgames.com/confidentialite/ (une partie par jeu,
   son ancre est le nom du jeu), l'ancre `des-de-plateau` dans le titre Double Six de la confidentialité (le message
   RGPD d'AdMob de Double Six y mène), et https://pixelabsgames.com/double-six/#codes (le lien de l'appli y arrive).
+  Leurs versions anglaises aussi, données au projet Double Six : https://pixelabsgames.com/en/privacy/ (mêmes
+  ancres) et https://pixelabsgames.com/en/double-six/#codes.
 - `app-ads.txt` (AdMob le lit), `CNAME`, `.nojekyll`.
 
-## La confidentialité, en deux langues
+## Les pages en deux langues
 
-- `confidentialite/` (en français, où mènent les applis) et `en/privacy/` (en anglais, demandée par Cédric le
-  6 décembre 2026) ont les mêmes parties et les mêmes ancres. Chacune a en haut un lien vers l'autre, et la page
-  française en a un aussi sous le titre de chaque jeu, là où arrivent les applis. Un nouveau jeu a sa partie dans les
-  deux, avec ce lien.
-- Tout changement de l'une se fait aussi dans l'autre, dans la même pull request ; leurs dates « Dernière mise à
-  jour » et « Last updated » restent les mêmes.
-- En anglais : apostrophe ’, guillemets “ ”, pas d'espace avant « : ». Un nom vu dans un jeu s'écrit comme le jeu
-  l'affiche, avec sa traduction entre parenthèses s'il n'est pas en anglais (Patchwork Party n'existe qu'en français).
+- Deux pages ont leur version anglaise (demandées par Cédric le 6 décembre 2026) : la confidentialité,
+  `confidentialite/` (où mènent les applis) et `en/privacy/`, et la page de Double Six, `double-six/` et
+  `en/double-six/`. Les deux langues ont les mêmes parties et les mêmes ancres (`codes` compris). Chacune a en haut un
+  lien vers l'autre (« English version », « Version française »), et chaque page française en a un aussi là où
+  arrivent les applis : sous le titre de chaque jeu de la confidentialité, dans l'encadré des codes de Double Six. Un
+  nouveau jeu a sa partie de la confidentialité dans les deux langues, avec ce lien.
+- Chaque paire a ses balises `hreflang` : `fr`, `en`, et `x-default` vers la page anglaise, la langue que comprennent
+  le plus de joueurs étrangers ; `og:locale` en `fr_FR` et `en_US`.
+- Tout changement de l'une se fait aussi dans l'autre, dans la même pull request : un code cadeau qui arrive ou qui
+  finit, une nouvelle version, un nouveau jeu. Les dates « Dernière mise à jour » et « Last updated » de la
+  confidentialité restent les mêmes.
+- En anglais : l'orthographe américaine, celle des applis et de leurs fiches Google Play en anglais (color, favorite,
+  personalized ; « December 14, 2026 »), l'apostrophe ’, les guillemets “ ”, pas d'espace avant « : ». Un nom vu dans
+  un jeu s'écrit comme le jeu l'affiche en anglais, avec sa traduction entre parenthèses s'il n'est pas en anglais
+  (Patchwork Party n'existe qu'en français).
 
 ## Écrire
 
 - Français, en « vous ». Espace insécable (U+00A0) avant « : », « ; », « ! », « ? » et à l'intérieur des « » ;
   apostrophe ’ (U+2019), jamais '. Pour remplacer un texte, le chercher avec ces caractères.
 - Le site suit la fiche Google Play de chaque jeu (icône, version, description, nouveautés) : à chaque nouvelle
-  version, mettre sa page et sa carte de l'accueil à jour de soi-même, sans attendre qu'on le demande.
-- Une image changée garde son nom de fichier et prend `?v=<version du jeu>` partout où elle sert (accueil et page).
+  version, mettre sa page (dans ses deux langues) et sa carte de l'accueil à jour de soi-même, sans attendre qu'on le
+  demande.
+- Une image changée garde son nom de fichier et prend `?v=<version du jeu>` partout où elle sert (accueil et pages).
   L'icône d'un jeu : l'adresse `og:image` de sa fiche publique, en `=s512`, réduite à 440 × 440 en JPEG.
 
 ## Codes cadeaux
 
-- Une partie « Codes cadeaux en cours » (`id="codes"`), juste avant le bouton « Télécharger sur Google Play ». Le
-  lendemain du dernier jour d'un code, sa ligne devient « Aucun code en ce moment. » ; le titre et la ligne « Pour
-  l'utiliser… » restent.
+- Une partie « Codes cadeaux en cours » (`id="codes"` ; « Current gift codes » en anglais), juste avant le bouton
+  « Télécharger sur Google Play ». Le lendemain du dernier jour d'un code, sa ligne devient « Aucun code en ce
+  moment. » (« No codes right now. ») ; le titre, le lien « English version » de la page française et la ligne « Pour
+  l'utiliser… » (« To use it… ») restent.
 - Rien sur Discord ni sur les réseaux sans le « validé » de Cédric sur le texte exact.
 - Les codes de Patchwork Party sont dans `patchwork-party/codes.json`, en empreintes seulement (voir `README.md`).
