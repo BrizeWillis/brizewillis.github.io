@@ -17,9 +17,11 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   confidentialité et les conditions d'utilisation hors parties des jeux, les mentions légales, `app-ads.txt`,
   `404.html`, `assets/style.css`, le haut et le bas des pages.
 - Les conditions d'utilisation (Cédric, 9 décembre 2026 : « Oui, Patchwork d'abord ») ont une partie commune à tous
-  les jeux (les achats, l'achat qui ne marche pas, changer d'avis dans les 14 jours, jouer loyalement, l'arrêt d'un
-  jeu, un désaccord), puis une partie par jeu. Ce qu'elles promettent engage le studio : une partie commune ne change
-  qu'avec l'accord de Cédric, et une partie de jeu suit le jeu (prix, offres, abonnement, cadeaux et leurs chances).
+  les jeux (les achats, l'achat qui ne marche pas, jouer loyalement, l'arrêt d'un jeu, un désaccord), puis une partie
+  par jeu. Ce qu'elles promettent engage le studio : une partie commune ne change qu'avec l'accord de Cédric, et une
+  partie de jeu suit le jeu (prix, offres, abonnement, cadeaux et leurs chances). Elles suivent la loi, sans rien
+  promettre de plus pour un changement d'avis (choix de Cédric, le même soir) ; jamais « aucun remboursement » ni
+  « tous les achats sont définitifs », les phrases que les associations de consommateurs attaquent.
 - Un changement commun (style, haut ou bas des pages) se fait sans changer l'aspect des autres pages, et se dit dans
   la pull request.
 
