@@ -6,14 +6,22 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 
 ## Qui fait quoi (choix de Cédric, 6 décembre 2026)
 
-- **Chaque jeu tient sa page, sa carte de l'accueil, ses images, ses codes cadeaux et sa partie de la
-  confidentialité.** Double Six, son projet Claude : sa page, dans ses deux langues (`double-six/` et
-  `en/double-six/`), sa carte dans `index.html`, `assets/double-six-*` et la partie `id="double-six"` de la
-  confidentialité, dans ses deux langues aussi (`confidentialite/index.html` et `en/privacy/index.html`). Patchwork
-  Party, son projet : `patchwork-party/` et sa carte.
+- **Chaque jeu tient sa page, sa carte de l'accueil, ses images, ses codes cadeaux et ses parties de la
+  confidentialité et des conditions d'utilisation.** Double Six, son projet Claude : sa page, dans ses deux langues
+  (`double-six/` et `en/double-six/`), sa carte dans `index.html`, `assets/double-six-*` et la partie
+  `id="double-six"` de la confidentialité, dans ses deux langues aussi (`confidentialite/index.html` et
+  `en/privacy/index.html`), comme celle des conditions d'utilisation quand il l'écrira (`conditions/index.html` et
+  `en/terms/index.html`). Patchwork Party, son projet : `patchwork-party/`, sa carte et ses parties
+  `id="patchwork-party"`.
 - **Le fil administratif du studio** (projet Patchwork Party) tient tout le reste : l'accueil hors cartes des jeux, la
-  confidentialité hors parties des jeux, les mentions légales, `app-ads.txt`, `404.html`, `assets/style.css`, le haut
-  et le bas des pages.
+  confidentialité et les conditions d'utilisation hors parties des jeux, les mentions légales, `app-ads.txt`,
+  `404.html`, `assets/style.css`, le haut et le bas des pages.
+- Les conditions d'utilisation (Cédric, 9 décembre 2026 : « Oui, Patchwork d'abord ») ont une partie commune à tous
+  les jeux (les achats, l'achat qui ne marche pas, jouer loyalement, l'arrêt d'un jeu, un désaccord), puis une partie
+  par jeu. Ce qu'elles promettent engage le studio : une partie commune ne change qu'avec l'accord de Cédric, et une
+  partie de jeu suit le jeu (prix, offres, abonnement, cadeaux et leurs chances). Elles suivent la loi, sans rien
+  promettre de plus pour un changement d'avis (choix de Cédric, le même soir) ; jamais « aucun remboursement » ni
+  « tous les achats sont définitifs », les phrases que les associations de consommateurs attaquent.
 - Un changement commun (style, haut ou bas des pages) se fait sans changer l'aspect des autres pages, et se dit dans
   la pull request.
 
@@ -33,22 +41,25 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   son ancre est le nom du jeu), l'ancre `des-de-plateau` dans le titre Double Six de la confidentialité (le message
   RGPD d'AdMob de Double Six y mène), et https://pixelabsgames.com/double-six/#codes (le lien de l'appli y arrive).
   Leurs versions anglaises aussi, données au projet Double Six : https://pixelabsgames.com/en/privacy/ (mêmes
-  ancres) et https://pixelabsgames.com/en/double-six/#codes.
+  ancres) et https://pixelabsgames.com/en/double-six/#codes. Et les conditions d'utilisation,
+  https://pixelabsgames.com/conditions/ et https://pixelabsgames.com/en/terms/ (mêmes ancres que la confidentialité) :
+  la Play Console les montre sur la fiche de chaque jeu qui les donne, dans le monde entier à partir du 1er mars 2027.
 - `app-ads.txt` (AdMob le lit), `CNAME`, `.nojekyll`.
 
 ## Les pages en deux langues
 
-- Deux pages ont leur version anglaise (demandées par Cédric le 6 décembre 2026) : la confidentialité,
-  `confidentialite/` (où mènent les applis) et `en/privacy/`, et la page de Double Six, `double-six/` et
-  `en/double-six/`. Les deux langues ont les mêmes parties et les mêmes ancres (`codes` compris). Chacune a en haut un
-  lien vers l'autre (« English version », « Version française »), et chaque page française en a un aussi là où
-  arrivent les applis : sous le titre de chaque jeu de la confidentialité, dans l'encadré des codes de Double Six. Un
-  nouveau jeu a sa partie de la confidentialité dans les deux langues, avec ce lien.
+- Trois pages ont leur version anglaise : la confidentialité, `confidentialite/` (où mènent les applis) et
+  `en/privacy/`, et la page de Double Six, `double-six/` et `en/double-six/` (demandées par Cédric le 6 décembre
+  2026), puis les conditions d'utilisation, `conditions/` et `en/terms/` (9 décembre 2026). Les deux langues ont les
+  mêmes parties et les mêmes ancres (`codes` compris). Chacune a en haut un lien vers l'autre (« English version »,
+  « Version française »), et chaque page française en a un aussi là où arrivent les applis : sous le titre de chaque
+  jeu de la confidentialité et des conditions d'utilisation, dans l'encadré des codes de Double Six. Un nouveau jeu a
+  ses parties de la confidentialité et des conditions d'utilisation dans les deux langues, avec ce lien.
 - Chaque paire a ses balises `hreflang` : `fr`, `en`, et `x-default` vers la page anglaise, la langue que comprennent
   le plus de joueurs étrangers ; `og:locale` en `fr_FR` et `en_US`.
 - Tout changement de l'une se fait aussi dans l'autre, dans la même pull request : un code cadeau qui arrive ou qui
   finit, une nouvelle version, un nouveau jeu. Les dates « Dernière mise à jour » et « Last updated » de la
-  confidentialité restent les mêmes.
+  confidentialité restent les mêmes, comme celles des conditions d'utilisation.
 - En anglais : l'orthographe américaine, celle des applis et de leurs fiches Google Play en anglais (color, favorite,
   personalized ; « December 14, 2026 »), l'apostrophe ’, les guillemets “ ”, pas d'espace avant « : ». Un nom vu dans
   un jeu s'écrit comme le jeu l'affiche en anglais, avec sa traduction entre parenthèses s'il n'est pas en anglais
