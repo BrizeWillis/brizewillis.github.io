@@ -13,9 +13,9 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   `en/privacy/index.html`), comme celle des conditions d'utilisation quand il l'écrira (`conditions/index.html` et
   `en/terms/index.html`). Patchwork Party, son projet : `patchwork-party/`, sa carte et ses parties
   `id="patchwork-party"`.
-- **Le fil administratif du studio** (projet Patchwork Party) tient tout le reste : l'accueil hors cartes des jeux, la
-  confidentialité et les conditions d'utilisation hors parties des jeux, les mentions légales, `app-ads.txt`,
-  `404.html`, `assets/style.css`, le haut et le bas des pages.
+- **L'assistant du studio** (son projet Claude, « Studio PixeLabs Games », depuis le 12 décembre 2026) tient tout le
+  reste : l'accueil hors cartes des jeux, la confidentialité et les conditions d'utilisation hors parties des jeux, les
+  mentions légales, `app-ads.txt`, `404.html`, `assets/style.css`, le haut et le bas des pages.
 - Les conditions d'utilisation (Cédric, 9 décembre 2026 : « Oui, Patchwork d'abord ») ont une partie commune à tous
   les jeux (les achats, l'achat qui ne marche pas, jouer loyalement, l'arrêt d'un jeu, un désaccord), puis une partie
   par jeu. Ce qu'elles promettent engage le studio : une partie commune ne change qu'avec l'accord de Cédric, et une
