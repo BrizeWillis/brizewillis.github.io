@@ -12,7 +12,10 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   `id="double-six"` de la confidentialité, dans ses deux langues aussi (`confidentialite/index.html` et
   `en/privacy/index.html`), comme celle des conditions d'utilisation quand il l'écrira (`conditions/index.html` et
   `en/terms/index.html`). Patchwork Party, son projet : `patchwork-party/`, sa carte et ses parties
-  `id="patchwork-party"`.
+  `id="patchwork-party"`. Yatzy Home, son projet (« Projet Yams ») : sa page, dans ses deux langues (`yatzy-home/` et
+  `en/yatzy-home/`), sa carte dans `index.html`, `assets/yatzy-home-*` et ses parties `id="yatzy-home"` de la
+  confidentialité et des conditions d'utilisation, dans leurs deux langues. Il n'a pas de codes cadeaux : sa page n'a
+  pas de partie « Codes cadeaux en cours ».
 - **L'assistant du studio** (son projet Claude, « Studio PixeLabs Games », depuis le 12 décembre 2026) tient tout le
   reste : l'accueil hors cartes des jeux, la confidentialité et les conditions d'utilisation hors parties des jeux, les
   mentions légales, `app-ads.txt`, `404.html`, `assets/style.css`, le haut et le bas des pages.
@@ -44,13 +47,16 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   ancres) et https://pixelabsgames.com/en/double-six/#codes. Et les conditions d'utilisation,
   https://pixelabsgames.com/conditions/ et https://pixelabsgames.com/en/terms/ (mêmes ancres que la confidentialité) :
   la Play Console les montre sur la fiche de chaque jeu qui les donne, dans le monde entier à partir du 1er mars 2027.
+  Celles de Yatzy Home : https://pixelabsgames.com/confidentialite/#yatzy-home et
+  https://pixelabsgames.com/en/privacy/#yatzy-home (le bouton « Politique de confidentialité » de ses Paramètres).
 - `app-ads.txt` (AdMob le lit), `CNAME`, `.nojekyll`.
 
 ## Les pages en deux langues
 
-- Trois pages ont leur version anglaise : la confidentialité, `confidentialite/` (où mènent les applis) et
+- Quatre pages ont leur version anglaise : la confidentialité, `confidentialite/` (où mènent les applis) et
   `en/privacy/`, et la page de Double Six, `double-six/` et `en/double-six/` (demandées par Cédric le 6 décembre
-  2026), puis les conditions d'utilisation, `conditions/` et `en/terms/` (9 décembre 2026). Les deux langues ont les
+  2026), puis les conditions d'utilisation, `conditions/` et `en/terms/` (9 décembre 2026), puis la page de Yatzy Home,
+  `yatzy-home/` et `en/yatzy-home/` (sortie le 17 décembre 2026). Les deux langues ont les
   mêmes parties et les mêmes ancres (`codes` compris). Chacune a en haut un lien vers l'autre (« English version »,
   « Version française »), et chaque page française en a un aussi là où arrivent les applis : sous le titre de chaque
   jeu de la confidentialité et des conditions d'utilisation, dans l'encadré des codes de Double Six. Un nouveau jeu a
