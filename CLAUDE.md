@@ -11,7 +11,8 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   (`double-six/` et `en/double-six/`), sa carte dans `index.html`, `assets/double-six-*` et la partie
   `id="double-six"` de la confidentialité, dans ses deux langues aussi (`confidentialite/index.html` et
   `en/privacy/index.html`), comme celle des conditions d'utilisation quand il l'écrira (`conditions/index.html` et
-  `en/terms/index.html`). Patchwork Party, son projet : `patchwork-party/`, sa carte et ses parties
+  `en/terms/index.html`). Patchwork Party, son projet : sa page, dans ses deux langues (`patchwork-party/` et
+  `en/patchwork-party/`), sa carte et ses parties
   `id="patchwork-party"`. Yatzy Home, son projet (« Projet Yams ») : sa page, dans ses deux langues (`yatzy-home/` et
   `en/yatzy-home/`), sa carte dans `index.html`, `assets/yatzy-home-*` et ses parties `id="yatzy-home"` de la
   confidentialité et des conditions d'utilisation, dans leurs deux langues. Il n'a pas de codes cadeaux : sa page n'a
@@ -55,10 +56,11 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 
 ## Les pages en deux langues
 
-- Quatre pages ont leur version anglaise : la confidentialité, `confidentialite/` (où mènent les applis) et
+- Cinq pages ont leur version anglaise : la confidentialité, `confidentialite/` (où mènent les applis) et
   `en/privacy/`, et la page de Double Six, `double-six/` et `en/double-six/` (demandées par Cédric le 6 décembre
   2026), puis les conditions d'utilisation, `conditions/` et `en/terms/` (9 décembre 2026), puis la page de Yatzy Home,
-  `yatzy-home/` et `en/yatzy-home/` (sortie le 17 décembre 2026). Les deux langues ont les
+  `yatzy-home/` et `en/yatzy-home/` (sortie le 17 décembre 2026), puis la page de Patchwork Party, `patchwork-party/` et
+  `en/patchwork-party/` (le jeu sort en français et en anglais : Cédric, 19 décembre 2026). Les deux langues ont les
   mêmes parties et les mêmes ancres (`codes` compris). Chacune a en haut un lien vers l'autre (« English version »,
   « Version française »), et chaque page française en a un aussi là où arrivent les applis : sous le titre de chaque
   jeu de la confidentialité et des conditions d'utilisation, dans l'encadré des codes de Double Six. Un nouveau jeu a
@@ -71,7 +73,7 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 - En anglais : l'orthographe américaine, celle des applis et de leurs fiches Google Play en anglais (color, favorite,
   personalized ; « December 14, 2026 »), l'apostrophe ’, les guillemets “ ”, pas d'espace avant « : ». Un nom vu dans
   un jeu s'écrit comme le jeu l'affiche en anglais, avec sa traduction entre parenthèses s'il n'est pas en anglais
-  (Patchwork Party n'existe qu'en français).
+  (un jeu qui n'existe qu'en français).
 
 ## Écrire
 
