@@ -37,7 +37,7 @@
   <article class="card doc">
     <p class="lang"><a href="/confidentialite/" hreflang="fr" lang="fr">Version française</a></p>
     <h1>Privacy</h1>
-    <p class="updated">Last updated: December 19, 2026</p>
+    <p class="updated">Last updated: December 20, 2026</p>
     <p>This page explains what data our games and this website use, why, and how to stay in control of it. In short: our games do not ask for your name, your email address or an account, and we do not sell any data.</p>
 
     <h2>Who is responsible?</h2>
@@ -107,22 +107,30 @@
     <h3>Ads</h3>
     <p>The app is free thanks to ads, provided by Google AdMob: a banner at the top of the game, the summary, “Rules” and “Games played”, and a full-screen ad at the end of a game, when you tap “Finish”. You can also choose to watch a video ad to unlock a die or a mat. To choose the ads, show them, measure them and fight fraud, Google may use your device’s advertising ID, your IP address (which gives an approximate location), the device model, the way you interact with ads and diagnostic information. We do not see this information: we only receive overall figures (number of ads shown, revenue).</p>
     <p>In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent when it opens, before any personalized ad: you can accept, refuse or choose in detail. You can change your mind at any time in “Settings” (the gear), “Ad choices” line. On Android, you can also reset or delete your advertising ID in the device settings (“Ads” section). Learn more: <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses information from sites or apps that use its services</a>.</p>
-    <p>Ads need the internet. To know whether your phone is connected, the app only asks Android.</p>
+    <p>To know whether your phone is connected to the internet, which ads and the anonymous counters need, the app only asks Android.</p>
     <h3>The “Yatzy Home Ad-Free” purchase</h3>
-    <p>The “Yatzy Home Ad-Free” purchase, paid only once in “Settings”, removes the banner and the end-of-game ad forever, lets you play offline and gives you all the dice and mats.</p>
+    <p>The “Yatzy Home Ad-Free” purchase, paid only once in “Settings”, removes the banner and the end-of-game ad forever, and gives you all the dice and mats.</p>
     <p>Payment is made entirely through Google Play, with your Google account. We never see your payment information (bank card, billing address). Google Play only tells the app, on your device, that the purchase was made, and the app keeps this on your device. It sends this information to no one.</p>
     <p>To manage orders (for example a refund), Google Play gives us the useful information about each purchase, such as an order number, the date and the country, but never your bank details.</p>
     <p>After the purchase, the app no longer contacts Google AdMob. The purchase is linked to your Google account: it comes back by itself if you reinstall the app or change phones with the same account.</p>
+    <h3>Anonymous counters</h3>
+    <p>To know how the game is played and whether players come back, the app adds 1 to monthly totals, kept by Google Firebase (Cloud Firestore database, in Belgium): a finished game (solo, with several players on one phone, one phone each or against the computer), a game finished without the internet, an end-of-game ad or a video watched, a purchase, an install, a return the next day and on the seventh day. This “+1” carries no identifier, nor anything that says who sends it: we only see totals, such as “solo games finished: 1,240 in December.” These counters are for all players, without a question, and are only used to improve the game.</p>
+    <p>To count the return on the next day and on the seventh day, the app keeps the date it was installed on your phone, until the eighth day. Without the internet, the “+1”s wait on your phone and are sent when the internet comes back. The totals are deleted after 25 months.</p>
+    <p>To check that these “+1”s really come from the game, Firebase App Check asks Google Play (Play Integrity) for a token showing that the app is the one from Google Play, on a real phone; for this, Google processes information about your device and the app. As with any web page, Google sees your phone’s IP address.</p>
+    <h3>Game analytics</h3>
+    <p>On the summary of your first finished game, the app asks you, only once, whether you agree to more detailed measurements. Without your consent, GameAnalytics does not start and the app sends it nothing.</p>
+    <p>With your consent, the app tells GameAnalytics, our measurement tool, what happens in your games: games started, finished or stopped (the game mode, the number of players and the duration), ads watched, videos and purchases, and the time spent in the game. GameAnalytics adds a randomly drawn identifier, the app identifier Android provides (App Set ID) and technical information: phone model, Android and game versions, country. Never first names, scores or your short notes.</p>
+    <p>These measurements are only used to improve the game, for example to see how long games last. GameAnalytics processes them on our behalf and keeps them for 12 months at most, before deleting them or making them anonymous. You can change your mind at any time in “Settings” (the gear), on the “Game analytics” line.</p>
     <h3>Children</h3>
     <p>The app is not specifically aimed at children under 13 and does not seek to collect information about them.</p>
     <h3>Our legal basis</h3>
-    <p>Your consent, for personalized ads; your purchase, to give you what you bought; our legitimate interest in funding a free app, for non-personalized ads.</p>
+    <p>Your consent, for personalized ads and game analytics; your purchase, to give you what you bought; our legitimate interest in funding a free app, for non-personalized ads, and in improving the game by counting without knowing who plays, for the anonymous counters.</p>
     <h3>Contact us</h3>
     <p>For any question about Yatzy Home or your data: <a href="mailto:contact@pixelabsgames.com">contact@pixelabsgames.com</a>.</p>
 
     <h2>The services that help us</h2>
     <ul>
-      <li>Google AdMob and Google Play, for the ads and purchases of our apps, and Google for the connection between phones in Yatzy Home (Nearby Connections) and for the time and the anonymous counters in Patchwork Party (Firebase): <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></li>
+      <li>Google AdMob and Google Play, for the ads and purchases of our apps, and Google for the connection between phones in Yatzy Home (Nearby Connections), for the time and the anonymous counters in Patchwork Party and for the anonymous counters in Yatzy Home (Firebase): <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></li>
       <li>GameAnalytics, for game measurements: <a href="https://www.gameanalytics.com/trust/privacy-notice">GameAnalytics privacy notice</a></li>
       <li>GitHub Pages, to host this website, the promo code list of Patchwork Party and the time the game asks for: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></li>
     </ul>
