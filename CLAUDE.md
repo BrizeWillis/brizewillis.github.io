@@ -35,7 +35,9 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   attendre (accord de Cédric du 11 novembre 2026), puis il dit à Cédric en une ligne ce qui a changé, avec le lien.
 - Ne fusionner que ses propres pull requests, jamais celle de quelqu'un d'autre : le dépôt est public.
 - Pas de robot ni de modèle de pull request. Après la fusion, vérifier en ligne avec `curl` (code 200, le bon `?v=`
-  de l'image) : la mise en ligne prend une ou deux minutes.
+  de l'image) : la mise en ligne prend une ou deux minutes. Une page est en ligne quand le fichier servi est celui de
+  `main` (`diff <(git show origin/main:page/index.html) <(curl -s https://pixelabsgames.com/page/)`) : `grep` rate
+  les textes français, à cause des espaces insécables (fiche n° 77 de Double Six).
 
 ## Ce qui ne bouge pas
 
