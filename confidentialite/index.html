@@ -37,7 +37,7 @@
   <article class="card doc">
     <p class="lang"><a href="/en/privacy/" hreflang="en" lang="en">English version</a></p>
     <h1>Confidentialité</h1>
-    <p class="updated">Dernière mise à jour : 19 décembre 2026</p>
+    <p class="updated">Dernière mise à jour : 20 décembre 2026</p>
     <p>Cette page explique quelles données nos jeux et ce site utilisent, pourquoi, et comment garder la main dessus. En bref : nos jeux ne vous demandent ni nom, ni adresse e-mail, ni compte, et nous ne vendons aucune donnée.</p>
 
     <h2>Qui est responsable ?</h2>
@@ -85,6 +85,8 @@
     <p>Le paiement se fait entièrement chez Google Play, avec votre compte Google. Nous ne voyons jamais vos informations de paiement (carte bancaire, adresse de facturation). Google Play indique seulement à l’application, sur votre appareil, que l’achat a été fait, et l’application le garde sur votre appareil pour ne plus afficher de publicités et vous donner tous les dés et tapis. Elle n’envoie cette information à personne.</p>
     <p>Pour gérer les commandes (par exemple un remboursement), Google Play nous donne les informations utiles sur chaque achat, comme un numéro de commande, la date et le pays, mais jamais vos données bancaires.</p>
     <p>Après l’achat, l’application n’affiche plus de publicités et n’en demande plus à Google AdMob. L’achat est lié à votre compte Google : il revient tout seul si vous réinstallez l’application ou si vous changez de téléphone avec le même compte.</p>
+    <h3>La note sur Google Play</h3>
+    <p>Au bout de 30 lancers, l’application peut vous proposer, une seule fois, la fenêtre de Google Play pour noter Double Six. Si vous laissez une note ou un avis, c’est Google Play qui les reçoit et les publie sur la page de l’application, avec le nom de votre compte Google ; l’application ne voit ni votre note ni votre avis. Vous pouvez les modifier ou les supprimer à tout moment dans le Play Store.</p>
     <h3>Les enfants</h3>
     <p>L’application ne s’adresse pas spécialement aux enfants de moins de 13 ans et ne cherche pas à recueillir d’informations sur eux.</p>
     <h3>Ce qui nous y autorise</h3>
@@ -107,24 +109,30 @@
     <h3>Les publicités</h3>
     <p>L’application est gratuite grâce aux publicités, fournies par Google AdMob : un bandeau en haut de la partie, du résumé, des « Règles » et des « Parties jouées », et une publicité en plein écran à la fin d’une partie, quand vous appuyez sur « Terminer ». Vous pouvez aussi choisir de regarder une publicité vidéo pour débloquer un dé ou un tapis. Pour choisir les publicités, les afficher, les mesurer et lutter contre la fraude, Google peut utiliser l’identifiant publicitaire de votre appareil, votre adresse IP (qui donne une position approximative), le modèle de l’appareil, la façon dont vous utilisez les publicités et des informations de diagnostic. Nous ne voyons pas ces informations : nous recevons seulement des chiffres d’ensemble (nombre de publicités affichées, revenus).</p>
     <p>Dans l’Espace économique européen, au Royaume-Uni et en Suisse, l’application vous demande votre accord à son ouverture, avant toute publicité personnalisée : vous pouvez accepter, refuser ou choisir en détail. Vous pouvez changer d’avis à tout moment dans « Paramètres » (la roue dentée), ligne « Choix des pubs ». Sur Android, vous pouvez aussi réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres de l’appareil (rubrique « Annonces »). En savoir plus : <a href="https://policies.google.com/technologies/partner-sites?hl=fr">comment Google utilise les informations des sites et applications partenaires</a>.</p>
-    <p>Les publicités ont besoin d’internet. Pour savoir si votre téléphone est connecté, l’application le demande seulement à Android.</p>
+    <p>Pour savoir si votre téléphone est connecté à internet, dont les publicités et les compteurs anonymes ont besoin, l’application le demande seulement à Android.</p>
     <h3>L’achat « Yatzy Home sans pub »</h3>
-    <p>L’achat « Yatzy Home sans pub », payé une seule fois dans « Paramètres », retire pour toujours le bandeau et la publicité de fin de partie, vous fait jouer hors ligne et vous donne tous les dés et tapis.</p>
+    <p>L’achat « Yatzy Home sans pub », payé une seule fois dans « Paramètres », retire pour toujours le bandeau et la publicité de fin de partie, et vous donne tous les dés et tapis.</p>
     <p>Le paiement se fait entièrement chez Google Play, avec votre compte Google. Nous ne voyons jamais vos informations de paiement (carte bancaire, adresse de facturation). Google Play indique seulement à l’application, sur votre appareil, que l’achat a été fait, et l’application le garde sur votre appareil. Elle n’envoie cette information à personne.</p>
     <p>Pour gérer les commandes (par exemple un remboursement), Google Play nous donne les informations utiles sur chaque achat, comme un numéro de commande, la date et le pays, mais jamais vos données bancaires.</p>
     <p>Après l’achat, l’application ne contacte plus Google AdMob. L’achat est lié à votre compte Google : il revient tout seul si vous réinstallez l’application ou changez de téléphone avec le même compte.</p>
-    <h3>La note sur Google Play</h3>
-    <p>Au bout de 30 lancers, l’application peut vous proposer, une seule fois, la fenêtre de Google Play pour noter Double Six. Si vous laissez une note ou un avis, c’est Google Play qui les reçoit et les publie sur la page de l’application, avec le nom de votre compte Google ; l’application ne voit ni votre note ni votre avis. Vous pouvez les modifier ou les supprimer à tout moment dans le Play Store.</p>
+    <h3>Les compteurs anonymes</h3>
+    <p>Pour savoir comment le jeu est joué et si les joueurs reviennent, l’application ajoute 1 à des totaux du mois, gardés par Google Firebase (base Cloud Firestore, en Belgique) : une partie finie (seul, à plusieurs sur un téléphone, chacun son téléphone ou contre l’ordinateur), une partie finie sans internet, une publicité de fin de partie ou une vidéo vue, un achat, une installation, un retour le lendemain et le septième jour. Ce « +1 » ne porte aucun identifiant, ni rien qui dise qui l’envoie : nous voyons seulement des totaux, comme « parties finies seul : 1 240 en décembre ». Ces compteurs servent à tous les joueurs, sans question, et ne servent qu’à améliorer le jeu.</p>
+    <p>Pour compter le retour du lendemain et du septième jour, l’application garde sur votre téléphone la date de son installation, jusqu’au huitième jour. Sans internet, les « +1 » attendent sur votre téléphone et partent au retour d’internet. Les totaux s’effacent au bout de 25 mois.</p>
+    <p>Pour vérifier que ces « +1 » viennent bien du jeu, Firebase App Check demande à Google Play (Play Integrity) un jeton qui atteste que l’application est celle de Google Play, sur un vrai téléphone ; Google traite pour cela des informations sur votre appareil et sur l’application. Comme pour toute page web, Google voit l’adresse IP de votre téléphone.</p>
+    <h3>Les mesures du jeu</h3>
+    <p>Sur le résumé de votre première partie finie, l’application vous demande, une seule fois, si vous êtes d’accord pour des mesures plus détaillées. Sans votre accord, GameAnalytics ne démarre pas et l’application ne lui envoie rien.</p>
+    <p>Avec votre accord, l’application envoie à GameAnalytics, notre outil de mesure, ce qui se passe dans vos parties : les parties commencées, finies ou arrêtées (le mode de jeu, le nombre de joueurs et la durée), les publicités vues, les vidéos et les achats, et le temps passé dans le jeu. GameAnalytics y ajoute un identifiant tiré au hasard, l’identifiant d’application que donne Android (App Set ID) et des informations techniques : modèle du téléphone, versions d’Android et du jeu, et le pays, déduit de l’adresse IP de la connexion. Jamais les prénoms, les scores ni vos petits mots.</p>
+    <p>Ces mesures nous servent seulement à améliorer le jeu, par exemple à voir combien de temps durent les parties. GameAnalytics les traite pour notre compte et les garde 12 mois au plus, avant de les effacer ou de les rendre anonymes. Vous pouvez changer d’avis à tout moment dans « Paramètres » (la roue dentée), ligne « Mesures du jeu ».</p>
     <h3>Les enfants</h3>
     <p>L’application ne s’adresse pas spécialement aux enfants de moins de 13 ans et ne cherche pas à recueillir d’informations sur eux.</p>
     <h3>Ce qui nous y autorise</h3>
-    <p>Votre accord, pour les publicités personnalisées ; votre achat, pour vous donner ce que vous avez acheté ; notre intérêt légitime à financer une application gratuite, pour les publicités non personnalisées.</p>
+    <p>Votre accord, pour les publicités personnalisées et les mesures du jeu ; votre achat, pour vous donner ce que vous avez acheté ; notre intérêt légitime à financer une application gratuite, pour les publicités non personnalisées, et à améliorer le jeu en comptant, sans savoir qui joue, pour les compteurs anonymes.</p>
     <h3>Nous contacter</h3>
     <p>Pour toute question sur Yatzy Home ou sur vos données : <a href="mailto:contact@pixelabsgames.com">contact@pixelabsgames.com</a>.</p>
 
     <h2>Les services qui nous aident</h2>
     <ul>
-      <li>Google AdMob et Google Play, pour les publicités et les achats de nos applications, et Google pour la connexion entre téléphones de Yatzy Home (Nearby Connections) et pour l’heure et les compteurs anonymes de Patchwork Party (Firebase) : <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a></li>
+      <li>Google AdMob et Google Play, pour les publicités et les achats de nos applications, et Google pour la connexion entre téléphones de Yatzy Home (Nearby Connections), pour l’heure et les compteurs anonymes de Patchwork Party et pour les compteurs anonymes de Yatzy Home (Firebase) : <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a></li>
       <li>GameAnalytics, pour les mesures du jeu : <a href="https://www.gameanalytics.com/trust/privacy-notice">avis de confidentialité de GameAnalytics</a> (en anglais)</li>
       <li>GitHub Pages, pour héberger ce site, la liste des codes promo de Patchwork Party et l’heure que le jeu demande : <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a></li>
     </ul>
