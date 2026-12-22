@@ -58,6 +58,10 @@ h2 { font-size: 30px; margin: 0 0 18px; }
 .features { padding-left: 22px; }
 .features li { margin-bottom: 8px; }
 .shot { margin: 0; }
+/* L'icône et la vidéo d'un jeu, l'une sous l'autre ; sur un téléphone, elles passent sous le texte et un lien y mène */
+.side { display: grid; gap: 28px; }
+.shot video { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 8px 20px rgba(0, 0, 0, .18); background: #1b6a49; }
+.to-video { display: none; }
 .shot figcaption { text-wrap: balance; }
 .shot figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); text-align: center; }
 /* Les codes cadeaux d'un jeu : l'ancre #codes, où mène le lien de l'appli */
@@ -95,6 +99,7 @@ footer p { margin: 0; }
   .split { grid-template-columns: 1fr; gap: 24px; }
   .split h1 { font-size: 36px; }
   .shot { max-width: 280px; margin: 0 auto; }
+  .to-video { display: block; }
   .codes { padding: 18px; }
   .doc { padding: 22px 18px; }
   .doc h1 { font-size: 30px; }

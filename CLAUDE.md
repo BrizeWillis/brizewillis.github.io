@@ -84,6 +84,9 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   demande.
 - Une image changée garde son nom de fichier et prend `?v=<version du jeu>` partout où elle sert (accueil et pages).
   L'icône d'un jeu : l'adresse `og:image` de sa fiche publique, en `=s512`, réduite à 440 × 440 en JPEG.
+- Une vidéo se pose en fichier du site (`<video>`, MP4 H.264 de 720 px de large, environ 2 Mo, `preload="metadata"`, une
+  image d'attente), jamais par le lecteur YouTube : il peut déposer des cookies, et la confidentialité promet que le
+  site n'en dépose aucun.
 
 ## Codes cadeaux
 
