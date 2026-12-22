@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pixelabsgames.belote.essai",
+      "sha256_cert_fingerprints": [
+        "57:75:BE:FE:8B:17:C6:CB:66:7C:17:B1:1B:A8:86:6A:3E:67:A9:0D:4F:32:C2:84:C5:1D:8E:28:C7:BB:6B:13"
+      ]
+    }
+  }
+]

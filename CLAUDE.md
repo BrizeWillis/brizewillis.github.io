@@ -53,6 +53,9 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   Celles de Yatzy Home : https://pixelabsgames.com/confidentialite/#yatzy-home et
   https://pixelabsgames.com/en/privacy/#yatzy-home (le bouton « Politique de confidentialité » de ses Paramètres).
 - `app-ads.txt` (AdMob le lit), `CNAME`, `.nojekyll`.
+- `.well-known/assetlinks.json` : Android y lit quelles applis ouvrent les liens de pixelabsgames.com (nom de l'appli et empreintes
+  SHA-256, publiques). Tenu par l'assistant du studio ; un jeu lui donne ses empreintes par une fiche. Une ligne retirée ou
+  fausse, et les liens d'invitation s'ouvrent dans le navigateur au lieu du jeu.
 
 ## Les pages en deux langues
 
