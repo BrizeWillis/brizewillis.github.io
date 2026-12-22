@@ -74,22 +74,31 @@
     <h3>What the app does not do</h3>
     <p>It asks for no account and no email address. It reads neither your contacts, nor your photos, nor your location.</p>
     <h3>What stays on your device</h3>
-    <p>Your settings (number of dice, color, sound…), the dice and tables you have unlocked, your custom dice, your favorite games and their sessions (the rolls, and the players’ first names and scores if you type them in) stay on your device. We receive none of this.</p>
+    <p>Your settings (number of dice, color, sound…), the dice and tables you have unlocked, your custom dice, your favorite games and their sessions (the rolls, and the players’ first names and scores if you type them in) stay on your device. We receive none of this; the counters and analytics described below only say which kinds of dice and which ready-made games are used.</p>
     <p>The history of a “Free play” session is forgotten when you close the app. The sessions of your favorite games are kept for 30 days, or longer if you give them a star. If your phone’s Google backup is turned on, Android may keep this information in your own backup. Everything is deleted from the device if you uninstall the app.</p>
     <h3>Ads</h3>
     <p>The app is free and shows a full-screen ad from time to time, provided by Google AdMob. You can also choose to watch a video ad, to earn rolls without ads or to unlock a die or a table. To choose the ad, show it, measure it and fight fraud, Google may use your device’s advertising ID, your IP address (which gives an approximate location), the device model and the way you interact with ads. We do not see this information: we only receive overall figures (number of ads shown, revenue).</p>
     <p>In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent the first time you launch it, before any personalized ad: you can accept, refuse or choose in detail. You can change your mind at any time in “Settings” (the gear), “Ad choices” line. On Android, you can also reset or delete your advertising ID in the device settings (“Ads” section). Learn more: <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses information from sites or apps that use its services</a>.</p>
+    <p>To know whether your phone is connected to the internet, which ads and the anonymous counters need, the app only asks Android.</p>
     <h3>The “Double Six Ad-Free” purchase</h3>
     <p>With the “Double Six Ad-Free” purchase, paid only once in “Settings”, you remove all ads forever and get all dice and tables.</p>
-    <p>Payment is made entirely through Google Play, with your Google account. We never see your payment information (bank card, billing address). Google Play only tells the app, on your device, that the purchase was made, and the app keeps this on your device so that it no longer shows ads and gives you all dice and tables. It sends this information to no one.</p>
+    <p>Payment is made entirely through Google Play, with your Google account. We never see your payment information (bank card, billing address). Google Play only tells the app, on your device, that the purchase was made, and the app keeps this on your device so that it no longer shows ads and gives you all dice and tables. It sends this information to no one, apart from the anonymous “+1” and, with your consent, the game analytics described below.</p>
     <p>To manage orders (for example a refund), Google Play gives us the useful information about each purchase, such as an order number, the date and the country, but never your bank details.</p>
     <p>After the purchase, the app no longer shows ads and no longer requests any from Google AdMob. The purchase is linked to your Google account: it comes back by itself if you reinstall the app or change phones with the same account.</p>
     <h3>Rating on Google Play</h3>
     <p>After 30 rolls, the app may offer you, only once, Google Play’s window to rate Double Six. If you leave a rating or a review, Google Play receives it and publishes it on the app’s page, with your Google account name; the app sees neither your rating nor your review. You can edit or delete them at any time in the Play Store.</p>
+    <h3>Anonymous counters</h3>
+    <p>To know how the app is used and whether players come back, it adds 1 to monthly totals, kept by Google Firebase (Cloud Firestore database, in Belgium): a play session (at least one roll), a session without the internet, the kinds of dice rolled and the ready-made games played during the session, an ad or a video watched, a purchase, an install, a return the next day and on the seventh day. The “+1”s of a session are sent together, with no identifier, nor anything that says who sends them: we only see totals, such as “sessions with a 20-sided die: 1,240 in December.” These counters are for all players, without a question, and are only used to improve the app.</p>
+    <p>To count the return on the next day and on the seventh day, the app keeps the date of your first session on your phone, until the eighth day. Without the internet, the “+1”s wait on your phone and are sent when the internet comes back. The totals are deleted after 25 months.</p>
+    <p>To check that these “+1”s really come from Double Six, Firebase App Check asks Google Play (Play Integrity) for a token showing that the app is the one from Google Play, on a real phone; for this, Google processes information about your device and the app. As with any web page, Google sees your phone’s IP address.</p>
+    <h3>Game analytics</h3>
+    <p>From the third time you open it, the app asks you, only once, whether you agree to more detailed measurements. Without your consent, GameAnalytics does not start and the app sends it nothing.</p>
+    <p>With your consent, the app tells GameAnalytics, our measurement tool, how you use it: the kinds of dice rolled and the ready-made games played, the number of rolls in a session, ads watched, videos and purchases, the time spent in the app and the days you come back. GameAnalytics adds a randomly drawn identifier, the app identifier Android provides (App Set ID) and technical information: phone model, Android and app versions, and the country, derived from the connection’s IP address. Never first names, scores, the results of your dice or the names you give your dice and games.</p>
+    <p>These measurements are only used to improve the app, for example to choose the next dice. GameAnalytics processes them on our behalf and keeps them for 12 months at most, before deleting them or making them anonymous. You can change your mind at any time in “Settings” (the gear), on the “Game analytics” line.</p>
     <h3>Children</h3>
     <p>The app is not specifically aimed at children under 13 and does not seek to collect information about them.</p>
     <h3>Our legal basis</h3>
-    <p>Your consent, for personalized ads; your purchase, to give you what you bought; our legitimate interest in funding a free app, for non-personalized ads.</p>
+    <p>Your consent, for personalized ads and game analytics; your purchase, to give you what you bought; our legitimate interest in funding a free app, for non-personalized ads, and in improving the app by counting without knowing who plays, for the anonymous counters.</p>
     <h3>Contact us</h3>
     <p>For any question about Double Six or your data: <a href="mailto:contact@pixelabsgames.com">contact@pixelabsgames.com</a>.</p>
 
@@ -130,7 +139,7 @@
 
     <h2>The services that help us</h2>
     <ul>
-      <li>Google AdMob and Google Play, for the ads and purchases of our apps, and Google for the connection between phones in Yatzy Home (Nearby Connections), for the time and the anonymous counters in Patchwork Party and for the anonymous counters in Yatzy Home (Firebase): <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></li>
+      <li>Google AdMob and Google Play, for the ads and purchases of our apps, and Google for the connection between phones in Yatzy Home (Nearby Connections), for the time and the anonymous counters in Patchwork Party and for the anonymous counters in Yatzy Home and Double Six (Firebase): <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></li>
       <li>GameAnalytics, for game measurements: <a href="https://www.gameanalytics.com/trust/privacy-notice">GameAnalytics privacy notice</a></li>
       <li>GitHub Pages, to host this website, the promo code list of Patchwork Party, the dates of its new levels and the time the game asks for: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></li>
     </ul>
