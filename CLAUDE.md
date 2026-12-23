@@ -56,6 +56,10 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 - `.well-known/assetlinks.json` : Android y lit quelles applis ouvrent les liens de pixelabsgames.com (nom de l'appli et empreintes
   SHA-256, publiques). Tenu par l'assistant du studio ; un jeu lui donne ses empreintes par une fiche. Une ligne retirée ou
   fausse, et les liens d'invitation s'ouvrent dans le navigateur au lieu du jeu.
+- `jeux/pubs.json` : l'interrupteur des pubs (idée de Cédric, 23 décembre 2026). Chaque jeu le lit : `true`, ses pubs sont
+  permises ; `false`, il n'en demande aucune. Seul l'assistant du studio le change, quand Cédric le demande ou pour
+  protéger ses comptes. Rien d'autre dedans que ces mots, et ni la raison ni la date dans un commit ou une pull
+  request : le dépôt est public. Un changement met jusqu'à dix minutes à arriver (cache de GitHub Pages).
 
 ## Les pages en deux langues
 
