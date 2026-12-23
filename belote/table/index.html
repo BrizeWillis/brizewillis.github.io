@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="EtgO-DcAnUsG1TkhKSnFoyWvyYeUSG1Pjj3nf491kFU">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Une table vous attend · Belote Home</title>
+<meta name="description" content="Un ami vous invite à sa table de Belote Home, pour une partie de belote classique ou de coinche.">
+<link rel="canonical" href="https://pixelabsgames.com/belote/table/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PixeLabs Games">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Belote Home : une table vous attend">
+<meta property="og:description" content="Un ami vous invite à sa table, pour une partie de belote classique ou de coinche. Touchez le lien pour le rejoindre.">
+<meta property="og:url" content="https://pixelabsgames.com/belote/table/">
+<meta property="og:image" content="https://pixelabsgames.com/assets/belote-home-icone.jpg">
+<meta property="og:image:width" content="440">
+<meta property="og:image:height" content="440">
+<meta property="og:image:alt" content="L’icône de Belote Home : le roi et la dame de cœur disent « Belote, rebelote ! »">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/Nunito-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Fraunces-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+/* La page d'une invitation : tout au milieu, l'icône du jeu en tête. */
+.invitation { max-width: 560px; margin: 0 auto 40px; text-align: center; }
+.invitation .shot img { width: 168px; margin: 0 auto 20px; }
+.invitation p { margin-left: auto; margin-right: auto; }
+.invitation .button { font-size: 19px; padding: 14px 28px; }
+.invitation .credit { font-size: 14px; color: var(--muted); margin-top: 28px; }
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="top">
+    <a href="/" aria-label="Accueil"><img src="/assets/pixelabs.svg" alt="PixeLabs Games" width="614" height="167"></a>
+    <nav aria-label="Menu"><a href="/#jeux">Jeux</a><a href="/#contact">Contact</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <article class="card doc invitation">
+    <figure class="shot"><img src="/assets/belote-home-icone.jpg" alt="Le roi et la dame de cœur disent « Belote, rebelote ! » dans une bulle blanche : l’icône de Belote Home" width="440" height="440"></figure>
+    <h1>Une table vous attend</h1>
+    <p class="lead">Un ami vous invite à sa table de Belote Home, pour une partie de belote classique ou de coinche.</p>
+    <p id="ouvrir" hidden><a class="button" id="bouton" href="/belote/table/">Ouvrir Belote Home</a></p>
+    <p id="deja" hidden>Le jeu est déjà sur ce téléphone ? Ce bouton vous mène à la table de votre ami.</p>
+    <p id="incomplet" hidden>Ce lien est incomplet. Demandez à votre ami de vous le renvoyer.</p>
+    <p><strong>Pas encore le jeu ?</strong> Belote Home arrive bientôt sur Google Play, pour les téléphones Android. Le jeu installé, touchez de nouveau le lien de votre ami.</p>
+    <p class="credit">Figures de l’icône : d’après David Bellot (SVG-cards), licence <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">LGPL 2.1</a>. <a href="/belote/cartes-de-paris-sources.zip">Leurs sources</a>.</p>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>© 2026 PixeLabs Games</p>
+    <nav aria-label="Informations"><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions d’utilisation</a><a href="/mentions-legales/">Mentions légales</a><a href="mailto:contact@pixelabsgames.com">Contact</a></nav>
+  </div>
+</footer>
+<script>
+// Le secret de l'invitation est après le « # » : il reste dans ce téléphone, cette page ne l'envoie nulle part.
+// Sur Android, le bouton rend l'invitation au jeu, s'il est installé. Aucun script d'un autre site ici.
+(function () {
+  // Un autre lien ouvert dans le même onglet ne change que ce qui suit le « # » : la page se relit pour montrer la bonne table.
+  addEventListener("hashchange", function () { location.reload(); });
+  var secret = location.hash.slice(1);
+  var montre = function (id) { document.getElementById(id).hidden = false; };
+  if (!/^[a-z2-9]{20}$/.test(secret)) { montre("incomplet"); return; }
+  if (!/Android/.test(navigator.userAgent)) return;
+  document.getElementById("bouton").href = "intent://pixelabsgames.com/belote/table/#" + secret
+    + "#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end";
+  montre("ouvrir"); montre("deja");
+})();
+</script>
+</body>
+</html>
