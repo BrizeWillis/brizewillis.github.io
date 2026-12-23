@@ -1,4 +1,6 @@
 {
   "lisezmoi": "Les codes promo de Patchwork Party. Chaque ligne donne l'empreinte d'un code (SHA-256), ce qu'il offre dans le jeu (coins : du fil ; add_slot, pluck, shuffle : des bonus) et, s'il y en a un, son dernier jour (until). Le code lui-même n'est pas écrit ici.",
-  "codes": []
+  "codes": [
+    {"hash": "916182c91f811e09d12df2bb23fb55f3aa28c3575ec470459b11bb6623323c56", "coins": 300, "add_slot": 1, "until": "2027-01-03"}
+  ]
 }

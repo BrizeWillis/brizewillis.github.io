@@ -1,4 +1,12 @@
 {
   "lisezmoi": "Les dates d'ouverture des prochains niveaux de Patchwork Party, que le jeu lit une fois par jour. Chaque ligne donne le nombre de niveaux du jeu (levels : 120, 140… 240) à partir d'un jour (date : 2027-02-08). Vide tant que le jeu n'est pas sorti.",
-  "series": []
+  "series": [
+    {"levels": 120, "date": "2026-12-31"},
+    {"levels": 140, "date": "2027-01-07"},
+    {"levels": 160, "date": "2027-01-14"},
+    {"levels": 180, "date": "2027-01-21"},
+    {"levels": 200, "date": "2027-01-28"},
+    {"levels": 220, "date": "2027-02-04"},
+    {"levels": 240, "date": "2027-02-11"}
+  ]
 }
