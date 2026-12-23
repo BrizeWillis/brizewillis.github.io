@@ -16,7 +16,8 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   `id="patchwork-party"`. Yatzy Home, son projet (« Projet Yams ») : sa page, dans ses deux langues (`yatzy-home/` et
   `en/yatzy-home/`), sa carte dans `index.html`, `assets/yatzy-home-*` et ses parties `id="yatzy-home"` de la
   confidentialité et des conditions d'utilisation, dans leurs deux langues. Il n'a pas de codes cadeaux : sa page n'a
-  pas de partie « Codes cadeaux en cours ».
+  pas de partie « Codes cadeaux en cours ». Belote Home, son projet : tout `belote/`, en français seulement (le jeu
+  n'existe qu'en français), `assets/belote-home-*`, puis sa carte et ses parties avant sa sortie.
 - **L'assistant du studio** (son projet Claude, « Studio PixeLabs Games », depuis le 12 décembre 2026) tient tout le
   reste : l'accueil hors cartes des jeux, la confidentialité et les conditions d'utilisation hors parties des jeux, les
   mentions légales, `app-ads.txt`, `404.html`, `assets/style.css`, le haut et le bas des pages.
