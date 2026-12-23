@@ -54,6 +54,12 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   Celles de Yatzy Home : https://pixelabsgames.com/confidentialite/#yatzy-home et
   https://pixelabsgames.com/en/privacy/#yatzy-home (le bouton « Politique de confidentialité » de ses Paramètres).
 - `app-ads.txt` (AdMob le lit), `CNAME`, `.nojekyll`.
+- https://pixelabsgames.com/belote/table/ : la page où mène une invitation de Belote Home quand le jeu n'est pas sur le
+  téléphone (le jeu écrit cette adresse dans chaque lien et chaque code à scanner ; le secret de la table est après le `#` et
+  ne part jamais chez le site). Aucun script d'un autre site sur cette page : il pourrait lire ce secret.
+- https://pixelabsgames.com/belote/cartes-de-paris-sources.zip : les sources des dessins de Belote Home sous licence LGPL 2.1
+  (figures de David Bellot). La licence demande que cette adresse marche tant que le jeu se distribue ; les crédits du jeu et
+  sa fiche Google Play la donnent.
 - `.well-known/assetlinks.json` : Android y lit quelles applis ouvrent les liens de pixelabsgames.com (nom de l'appli et empreintes
   SHA-256, publiques). Tenu par l'assistant du studio ; un jeu lui donne ses empreintes par une fiche. Une ligne retirée ou
   fausse, et les liens d'invitation s'ouvrent dans le navigateur au lieu du jeu.
