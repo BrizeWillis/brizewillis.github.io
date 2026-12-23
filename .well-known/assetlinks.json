@@ -8,5 +8,17 @@
         "57:75:BE:FE:8B:17:C6:CB:66:7C:17:B1:1B:A8:86:6A:3E:67:A9:0D:4F:32:C2:84:C5:1D:8E:28:C7:BB:6B:13"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pixelabsgames.belote",
+      "sha256_cert_fingerprints": [
+        "17:70:9B:29:78:3C:C4:DC:77:B5:59:C7:9A:DE:35:F2:22:95:8C:E1:9C:28:C3:67:A1:ED:AC:E8:94:F0:3D:39",
+        "0F:8E:F0:C3:F9:09:90:14:6E:FE:D7:C0:89:6D:CE:3B:87:00:ED:5A:CD:E4:74:A8:3C:93:A4:92:AD:B7:B7:77",
+        "12:C5:0F:9B:85:AE:6E:60:E7:2E:CB:EE:00:9E:A3:D7:06:0D:51:82:A1:3D:C3:AD:E6:41:13:81:6D:3F:27:E3"
+      ]
+    }
   }
 ]
