@@ -54,6 +54,8 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
   Celles de Yatzy Home : https://pixelabsgames.com/confidentialite/#yatzy-home et
   https://pixelabsgames.com/en/privacy/#yatzy-home (le bouton « Politique de confidentialité » de ses Paramètres).
 - `app-ads.txt` (AdMob le lit), `CNAME`, `.nojekyll`.
+- `robots.txt` et `sitemap.xml` (24 décembre 2026) : la liste des pages que Google peut montrer. Une page neuve y ajoute sa
+  ligne, dans la même pull request ; une page en `noindex` n'y va pas.
 - https://pixelabsgames.com/belote/table/ : la page où mène une invitation de Belote Home quand le jeu n'est pas sur le
   téléphone (le jeu écrit cette adresse dans chaque lien et chaque code à scanner ; le secret de la table est après le `#` et
   ne part jamais chez le site). Aucun script d'un autre site sur cette page : il pourrait lire ce secret.
