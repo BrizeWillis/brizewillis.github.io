@@ -6,6 +6,9 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 
 ## Qui fait quoi (choix de Cédric, 6 décembre 2026)
 
+- **La carte d'un jeu est à deux endroits depuis le 26 décembre 2026** : `index.html` et `en/index.html`, l'accueil en
+  anglais (carte de Cédric « Oui, les deux »). Partout où cette page dit « sa carte », c'est dans les deux, dans la même
+  pull request. Un jeu qui n'existe qu'en français n'a pas de carte en anglais.
 - **Chaque jeu tient sa page, sa carte de l'accueil, ses images, ses codes cadeaux et ses parties de la
   confidentialité et des conditions d'utilisation.** Double Six, son projet Claude : sa page, dans ses deux langues
   (`double-six/` et `en/double-six/`), sa carte dans `index.html`, `assets/double-six-*` et la partie
@@ -72,7 +75,9 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 
 ## Les pages en deux langues
 
-- Six pages ont leur version anglaise : la confidentialité, `confidentialite/` (où mènent les applis) et
+- L'accueil a sa version anglaise, `en/index.html` (Cédric, 26 décembre 2026) : mêmes parties, mêmes ancres ; le haut
+  des pages anglaises y mène.
+- Six autres pages ont la leur : la confidentialité, `confidentialite/` (où mènent les applis) et
   `en/privacy/`, et la page de Double Six, `double-six/` et `en/double-six/` (demandées par Cédric le 6 décembre
   2026), puis les conditions d'utilisation, `conditions/` et `en/terms/` (9 décembre 2026), puis la page de Yatzy Home,
   `yatzy-home/` et `en/yatzy-home/` (sortie le 17 décembre 2026), puis la page de Patchwork Party, `patchwork-party/` et
