@@ -72,11 +72,12 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 
 ## Les pages en deux langues
 
-- Cinq pages ont leur version anglaise : la confidentialité, `confidentialite/` (où mènent les applis) et
+- Six pages ont leur version anglaise : la confidentialité, `confidentialite/` (où mènent les applis) et
   `en/privacy/`, et la page de Double Six, `double-six/` et `en/double-six/` (demandées par Cédric le 6 décembre
   2026), puis les conditions d'utilisation, `conditions/` et `en/terms/` (9 décembre 2026), puis la page de Yatzy Home,
   `yatzy-home/` et `en/yatzy-home/` (sortie le 17 décembre 2026), puis la page de Patchwork Party, `patchwork-party/` et
-  `en/patchwork-party/` (le jeu sort en français et en anglais : Cédric, 19 décembre 2026). Les deux langues ont les
+  `en/patchwork-party/` (le jeu sort en français et en anglais : Cédric, 19 décembre 2026), puis la feuille de score à imprimer
+  de Yatzy Home, `yatzy-home/feuille-de-score/` et `en/yatzy-home/score-sheet/` (26 décembre 2026). Les deux langues ont les
   mêmes parties et les mêmes ancres (`codes` compris). Chacune a en haut un lien vers l'autre (« English version »,
   « Version française »), et chaque page française en a un aussi là où arrivent les applis : sous le titre de chaque
   jeu de la confidentialité et des conditions d'utilisation, dans l'encadré des codes de Double Six. Un nouveau jeu a
