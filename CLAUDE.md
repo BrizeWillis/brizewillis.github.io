@@ -62,6 +62,9 @@ clé, code cadeau en clair, coordonnées en plus de celles des mentions légales
 - https://pixelabsgames.com/belote/table/ : la page où mène une invitation de Belote Home quand le jeu n'est pas sur le
   téléphone (le jeu écrit cette adresse dans chaque lien et chaque code à scanner ; le secret de la table est après le `#` et
   ne part jamais chez le site). Aucun script d'un autre site sur cette page : il pourrait lire ce secret.
+- https://pixelabsgames.com/yatzyhome (27 décembre 2026) : l'adresse courte que Yatzy Home met dans « Partager le lien » ; elle mène
+  tout droit à sa fiche Google Play. Des messages déjà envoyés la portent : elle ne change plus. En `noindex`, hors de
+  `sitemap.xml` ; ce n'est pas la page du jeu, qui reste `yatzy-home/`.
 - https://pixelabsgames.com/belote/cartes-de-paris-sources.zip : les sources des dessins de Belote Home sous licence LGPL 2.1
   (figures de David Bellot). La licence demande que cette adresse marche tant que le jeu se distribue ; les crédits du jeu et
   sa fiche Google Play la donnent.
